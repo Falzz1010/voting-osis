@@ -1,0 +1,62 @@
+# Laravel
+*.log
+.env
+.env.*
+!.env.example
+.phpactor.json
+.phpunit.result.cache
+/auth.json
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+Homestead.json
+Homestead.yaml
+
+# IDE
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sqlite
+*.sqlite-journal
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Storage
+/storage/app/*
+!/storage/app/.gitkeep
+!/storage/app/templates
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Compiled
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# NPM
+npm-debug.log
+yarn-error.log
+
+# Test
+/coverage
+/.phpunit.cache
